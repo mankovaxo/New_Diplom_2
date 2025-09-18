@@ -1,1 +1,1 @@
-"# New_Diplom_2" 
+New_Diplom_2
